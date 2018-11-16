@@ -1,0 +1,1 @@
+FileDedupe is copyright Andrew Binstock (_@platypusguy_) 2016-18. All rights reserved. Distributed under the Creative Commons Attribution, Share-Alike License. 
