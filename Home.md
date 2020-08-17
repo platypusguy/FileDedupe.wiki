@@ -5,10 +5,11 @@ FileDedupe is a utility that checks one or more directories for duplicate files.
 An article on this utility and how it was designed and written appears in [Oracle's Java Magazine](https://blogs.oracle.com/javamagazine/the-joy-of-writing-command-line-utilities-finding-duplicate-files-part-1)
 
 ## How to run
-FileDedupe is written in Java 8. To run it, call it with the directory or directories to scan for duplicate files
+FileDedupe is written in Java 8. To run it, run the JAR file with the directory or directories to scan for duplicate files. Note that diretory of `.` is supported.
 Options:
--nosubdirs this flag prevents FileDedupe from checking subdirectories for duplicates.
--help or -h: shows this usage information
+
+`-nosubdirs` this flag prevents FileDedupe from checking subdirectories for duplicates.
+`-help` or `-h`: shows this usage information
 
 ## Testing
 The tests presented here generate code coverage of 90%. And FileDedupe has been tested on directories of more than 600,000 files. 
