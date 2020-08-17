@@ -1,1 +1,1 @@
-FileDedupe is copyright Andrew Binstock (_@platypusguy_) 2018-20. Distributed under the Creative Commons Attribution, Share-Alike License. 
+FileDedupe is copyright Andrew Binstock (_@platypusguy_) 2018-20. Distributed under the [Creative Commons Attribution, Share-Alike License](https://creativecommons.org/licenses/by-sa/3.0/us/). 
